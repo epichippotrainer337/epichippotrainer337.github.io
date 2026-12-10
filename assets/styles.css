@@ -566,13 +566,20 @@ h2 {
   font-weight: 700;
 }
 
-.repo-pending {
-  display: flex;
-  align-items: center;
-  gap: 0.9rem;
+.repo-row {
   margin-top: 0.6rem;
   padding-top: 1rem;
   border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  max-width: 40rem;
+  min-height: 2.75rem;
+  color: #d6e6ff;
+  font-weight: 700;
 }
 
 .github-icon {
@@ -582,6 +589,10 @@ h2 {
 
 .site-footer a {
   color: #d6e6ff;
+}
+
+.site-footer a:hover {
+  color: #ffffff;
 }
 
 @media (max-width: 800px) {

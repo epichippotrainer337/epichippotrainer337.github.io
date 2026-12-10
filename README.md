@@ -2,7 +2,11 @@
 
 Personal portfolio for Mahmud Mərdanlı, a first-year ADA University student studying in the IT field. GitHub username: [epichippotrainer337](https://github.com/epichippotrainer337).
 
-Open `index.html` in a browser. No build step is required. Home, About, and Projects link to each other in the header and the footer.
+Repository: [https://github.com/epichippotrainer337/epichippotrainer337.github.io](https://github.com/epichippotrainer337/epichippotrainer337.github.io)
+
+Intended GitHub Pages address: [https://epichippotrainer337.github.io/](https://epichippotrainer337.github.io/)
+
+That Pages address is the planned public site. This file does not confirm that the latest copy is published there. Open `index.html` in a browser to view the files locally. No build step is required.
 
 ## Pages
 
@@ -11,6 +15,12 @@ Open `index.html` in a browser. No build step is required. Home, About, and Proj
 - `projects.html` — Project 1, Hour of Code, and Robotics
 - `assets/styles.css` — shared layout and color styles
 - `assets/app.js` — discovery trail behavior on the About page
+- `assets/favicon.svg` — original MM monogram used as the tab icon
+- `.nojekyll` — tells GitHub Pages to publish these files as a static site
+- `.gitignore` — ignores local system junk such as `Thumbs.db` and `.DS_Store`
+- `.gitattributes` — stores text files with LF line endings
+
+Home, About, and Projects link to each other in the header and the footer. Each footer also links to the repository above. The visible link text is “GitHub repository epichippotrainer337/epichippotrainer337.github.io”, and that text is the link’s accessible name. The icon is decorative. Username links elsewhere on the site go to the GitHub profile, not this repository.
 
 ## Personal details used
 
@@ -20,12 +30,13 @@ Only these details are written into the site:
 - School: ADA University, first year, IT
 - Course site: SITE 1101 personal portfolio
 - GitHub username: epichippotrainer337
+- Repository: https://github.com/epichippotrainer337/epichippotrainer337.github.io
 
 Qualifications, activities, skills, and project descriptions are marked pending. They are not invented.
 
 ## Discovery trail
 
-On the About page, six stops reveal those same facts. Each stop is a button. Tab moves between them, and Enter or Space opens a stop. The status line counts opened stops and says when the trail is complete. Reset closes every stop.
+On the About page, six stops reveal those same study facts. Each stop is a button. Tab moves between them, and Enter or Space opens a stop. The status line counts opened stops and says when the trail is complete. Reset closes every stop.
 
 Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`, when local storage is available. If storage is blocked, the trail still works until the page is left or reset. The Background section repeats the same facts without the trail.
 
@@ -35,9 +46,10 @@ Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`,
 - Qualifications, activities, and skills
 - Descriptions for Project 1, Hour of Code, and Robotics
 - Original photos or screenshots for those three projects
-- Public GitHub repository link
 
-The footer shows the GitHub mark and the words **GitHub repository link pending**. That icon is not a link. The username links go to the GitHub profile, which is separate from this portfolio’s repository.
+## Save this chat
+
+In this app, copy the full conversation with **Chat actions > Copy > Copy Transcript**. Paste that copy into a new file and save it as `.md`. Keep the full transcript. This README is not a substitute for it.
 
 ## Design
 
