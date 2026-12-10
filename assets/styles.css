@@ -198,12 +198,19 @@ a:hover {
 }
 
 .portrait-frame {
-  min-height: 26rem;
-  aspect-ratio: 4 / 5;
-  padding: 2rem;
+  aspect-ratio: 1;
+  overflow: hidden;
   box-shadow:
     inset 0 0 0 0.7rem var(--white),
     inset 0 0 0 0.85rem var(--orange);
+}
+
+.portrait-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
 }
 
 .portrait-initials {
@@ -603,7 +610,6 @@ h2 {
   }
 
   .portrait-frame {
-    min-height: 0;
     max-width: 22rem;
   }
 

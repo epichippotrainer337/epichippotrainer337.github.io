@@ -10,10 +10,11 @@ That Pages address is the planned public site. This file does not confirm that t
 
 ## Pages
 
-- `index.html` — Home, with a profile-photo placeholder and a short introduction
+- `index.html` — Home, with a profile portrait and a short introduction
 - `about.html` — background from the facts above, pending qualifications, activities, and skills, plus a discovery trail
 - `projects.html` — Project 1, Hour of Code, and Robotics
 - `assets/styles.css` — shared layout and color styles
+- `assets/profile-portrait.png` — AI-assisted portrait edit derived from a photograph supplied by Mahmud
 - `assets/app.js` — discovery trail behavior on the About page
 - `assets/favicon.svg` — original MM monogram used as the tab icon
 - `.nojekyll` — tells GitHub Pages to publish these files as a static site
@@ -42,7 +43,6 @@ Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`,
 
 ## Still pending
 
-- Original profile photo
 - Qualifications, activities, and skills
 - Descriptions for Project 1, Hour of Code, and Robotics
 - Original photos or screenshots for those three projects
