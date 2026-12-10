@@ -2,44 +2,45 @@
 
 Personal portfolio for Mahmud Mərdanlı, a first-year ADA University student studying in the IT field. GitHub username: [epichippotrainer337](https://github.com/epichippotrainer337).
 
-This folder is the site itself. Phase 1 is the Home page only.
+Open `index.html` in a browser. No build step is required. Home, About, and Projects link to each other in the header and the footer.
 
-## What is here now
+## Pages
 
-- `index.html` — Home, with a profile-photo placeholder, a short introduction, navigation, and a footer
+- `index.html` — Home, with a profile-photo placeholder and a short introduction
+- `about.html` — background from the facts above, pending qualifications, activities, and skills, plus a discovery trail
+- `projects.html` — Project 1, Hour of Code, and Robotics
 - `assets/styles.css` — shared layout and color styles
-- `README.md` — this file
-
-Open `index.html` in a browser to view the page. No build step is required.
+- `assets/app.js` — discovery trail behavior on the About page
 
 ## Personal details used
 
-Only details supplied for this site are written into the page:
+Only these details are written into the site:
 
 - Name: Mahmud Mərdanlı
 - School: ADA University, first year, IT
 - Course site: SITE 1101 personal portfolio
 - GitHub username: epichippotrainer337
 
-No other biography, qualifications, activities, or project descriptions are included.
+Qualifications, activities, skills, and project descriptions are marked pending. They are not invented.
 
-## Marked as pending
+## Discovery trail
+
+On the About page, six stops reveal those same facts. Each stop is a button. Tab moves between them, and Enter or Space opens a stop. The status line counts opened stops and says when the trail is complete. Reset closes every stop.
+
+Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`, when local storage is available. If storage is blocked, the trail still works until the page is left or reset. The Background section repeats the same facts without the trail.
+
+## Still pending
 
 - Original profile photo
-- About page (background, qualifications, activities), planned as `about.html`
-- Projects page, planned as `projects.html`, for Project 1, Project 2 Hour of Code, and Project 3 Robotics, each with a title, description, and original photos or screenshots
-- Public GitHub repository link for this portfolio
+- Qualifications, activities, and skills
+- Descriptions for Project 1, Hour of Code, and Robotics
+- Original photos or screenshots for those three projects
+- Public GitHub repository link
 
-The footer shows the GitHub mark and the words **GitHub repository link pending**. That control is not a link. The username in the introduction goes to the GitHub profile, which is separate from the portfolio repository.
-
-Home, About, and Projects are in the navigation. About and Projects do not have files yet, so those links will not open a page until later phases add them.
+The footer shows the GitHub mark and the words **GitHub repository link pending**. That icon is not a link. The username links go to the GitHub profile, which is separate from this portfolio’s repository.
 
 ## Design
 
-Dark navy, bright blue, and warm orange on a light background, with a wide content column and a two-part home layout: photo frame, then introduction. Text uses a serif for headings and a system sans-serif for body copy so the page does not depend on a font download.
+Dark navy, bright blue, and warm orange on a light background. Headings use a serif. Body text uses a system sans-serif, so the pages do not need a font download.
 
-The header includes a skip link, a labeled navigation list, a current-page marker on Home, visible keyboard focus, and wrapping navigation so the menu stays usable on a narrow screen without a script.
-
-## Publishing
-
-Git history and GitHub Pages are not part of this phase. The repository address should replace the pending footer note after the public repository exists.
+Shared pieces are a skip link, labeled header and footer navigation, a current-page marker, visible keyboard focus, and wrapping navigation on a narrow screen.
