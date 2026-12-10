@@ -11,7 +11,7 @@ That Pages address is the planned public site. This file does not confirm that t
 ## Pages
 
 - `index.html` — Home, with a profile portrait and a short introduction
-- `about.html` — background from the facts above, pending qualifications, activities, and skills, plus a discovery trail
+- `about.html` — background, education, course progress, skill, recent website, and a discovery trail
 - `projects.html` — Project 1, Hour of Code, and Robotics
 - `assets/styles.css` — shared layout and color styles
 - `assets/profile-portrait.png` — AI-assisted portrait edit derived from a photograph supplied by Mahmud
@@ -28,24 +28,26 @@ Home, About, and Projects link to each other in the header and the footer. Each 
 Only these details are written into the site:
 
 - Name: Mahmud Mərdanlı
-- School: ADA University, first year, IT
+- Secondary school: ADA School, grades 10 and 11
+- University: ADA University, first year, IT
 - Course site: SITE 1101 personal portfolio
+- In progress: Code Academy AI Professional course; nearing completion, certificate not yet received
+- Skill: Adobe After Effects, with 180 hours of experience
+- Recent AI-built website: [AI Finder](https://ai-finder-discovery.fidaszy.chatgpt.site)
 - GitHub username: epichippotrainer337
 - Repository: https://github.com/epichippotrainer337/epichippotrainer337.github.io
 
-Qualifications, activities, skills, and project descriptions are marked pending. They are not invented.
+Course Projects 1, 2 (Hour of Code), and 3 (Robotics) are still pending descriptions and photos. Those details have not been invented.
 
 ## Discovery trail
 
 On the About page, six stops reveal those same study facts. Each stop is a button. Tab moves between them, and Enter or Space opens a stop. The status line counts opened stops and says when the trail is complete. Reset closes every stop.
 
-Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`, when local storage is available. If storage is blocked, the trail still works until the page is left or reset. The Background section repeats the same facts without the trail.
+Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`, when local storage is available. If storage is blocked, the trail still works until the page is left or reset. The Background section keeps the core study and profile facts available without the trail.
 
 ## Still pending
 
-- Qualifications, activities, and skills
-- Descriptions for Project 1, Hour of Code, and Robotics
-- Original photos or screenshots for those three projects
+- Descriptions and photos for Course Projects 1, 2 (Hour of Code), and 3 (Robotics)
 
 ## Save this chat
 
