@@ -12,7 +12,7 @@ That Pages address is the planned public site. This file does not confirm that t
 
 - `index.html` — Home, with a profile portrait and a short introduction
 - `about.html` — background, education, course progress, skill, recent website, and a discovery trail
-- `projects.html` — Project 1, Hour of Code, and Robotics
+- `projects.html` — Project 1 contribution, Team 50 Hour of Code and Robotics project details, and their supplied video links
 - `assets/styles.css` — shared layout and color styles
 - `assets/profile-portrait.png` — AI-assisted portrait edit derived from a photograph supplied by Mahmud
 - `assets/app.js` — discovery trail behavior on the About page
@@ -37,7 +37,11 @@ Only these details are written into the site:
 - GitHub username: epichippotrainer337
 - Repository: https://github.com/epichippotrainer337/epichippotrainer337.github.io
 
-Course Projects 1, 2 (Hour of Code), and 3 (Robotics) are still pending descriptions and photos. Those details have not been invented.
+## SITE 1101 projects
+
+- **Project 1:** Mahmud's supplied role is recording and filming for the final video submission, editing it, and narrating it. Its topic and video link have not been supplied.
+- **Project 2 — Hour of Code:** Team 50 delivered a session for 20 class 7C students at School No. 56, introducing ADA University and BugArena, explaining its levels and algorithms, and helping students. With some unreliable computers, students shared devices; the planned session finished on time. Mahmud's listed duties were video recording, more than four hours of editing, helping prepare certificates, and one-to-one student support. The team video is linked from the Projects page.
+- **Project 3 — Robotics:** Team 50 completed the basic robotics path in one lab session after earlier sessions were cancelled because of internet and electricity issues. The report describes reflected-light sensor steering and an alternative motor-rotation approach. The team video is linked from the Projects page. Mahmud's individual task is not specified in the report and still needs clarification; no personal role is claimed.
 
 ## Discovery trail
 
@@ -47,7 +51,9 @@ Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`,
 
 ## Still pending
 
-- Descriptions and photos for Course Projects 1, 2 (Hour of Code), and 3 (Robotics)
+- Project 1 topic and video link
+- Mahmud's individual duties for Project 3
+- Original photos or screenshots for all three projects; neither supplied Word report contained embedded photos
 
 ## Save this chat
 
