@@ -568,6 +568,10 @@ h2 {
   gap: 0.7rem;
 }
 
+.footer-inner > * {
+  min-width: 0;
+}
+
 .footer-name {
   margin: 0;
   font-family: var(--serif);
@@ -601,10 +605,15 @@ h2 {
   display: inline-flex;
   align-items: center;
   gap: 0.9rem;
-  max-width: 40rem;
+  max-width: 100%;
   min-height: 2.75rem;
   color: #d6e6ff;
   font-weight: 700;
+}
+
+.repo-link span {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .github-icon {
