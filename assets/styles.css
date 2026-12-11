@@ -371,6 +371,24 @@ h2 {
   border-top-color: var(--orange);
 }
 
+.project-media {
+  min-width: 0;
+  margin: 0;
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+}
+
+.project-media figcaption {
+  margin-top: 0.65rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
 .media-pending {
   min-height: 12rem;
   padding: 1.25rem;

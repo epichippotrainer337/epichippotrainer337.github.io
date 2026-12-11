@@ -12,7 +12,7 @@ That Pages address is the planned public site. This file does not confirm that t
 
 - `index.html` — Home, with a profile portrait and a short introduction
 - `about.html` — background, education, course progress, skill, recent website, and a discovery trail
-- `projects.html` — Project 1 contribution, Team 50 Hour of Code and Robotics project details, and their supplied video links
+- `projects.html` — Project 1 contribution, Team 50 Hour of Code and Robotics project details, and video-frame screenshots with source links
 - `assets/styles.css` — shared layout and color styles
 - `assets/profile-portrait.png` — AI-assisted portrait edit derived from a photograph supplied by Mahmud
 - `assets/app.js` — discovery trail behavior on the About page
@@ -39,20 +39,17 @@ Only these details are written into the site:
 
 ## SITE 1101 projects
 
-- **Project 1 — Logic Gates:** Mahmud's supplied role is recording and filming for the final video submission, editing it, and narrating it. The video link has not been supplied.
+- **Project 1 — Logic Gates:** Mahmud's supplied role is recording and filming for the final video submission, editing it, and narrating it. The video is linked from the Projects page.
 - **Project 2 — Hour of Code:** Team 50 delivered a session for 20 class 7C students at School No. 56, introducing ADA University and BugArena, explaining its levels and algorithms, and helping students. With some unreliable computers, students shared devices; the planned session finished on time. Mahmud's listed duties were video recording, more than four hours of editing, helping prepare certificates, and one-to-one student support. The team video is linked from the Projects page.
 - **Project 3 — Robotics:** Team 50 completed the basic robotics path in one lab session after earlier sessions were cancelled because of internet and electricity issues. The team explored reflected-light sensor steering and an alternative motor-rotation approach. Mahmud's corrected contribution table lists a 25% share, video editing, video recording, and help with calculations for the line follower. In first person: I recorded and edited the video and helped with calculations for the line-following robot. The team video is linked from the Projects page.
+
+Project images are genuine frames from the project videos: `assets/logic-gates-video.jpg` at 2:07 from [the Logic Gates video](https://www.youtube.com/watch?v=2-zTykdcECE), `assets/hour-of-code-video.jpg` at 4:35 from [the Team 50 Hour of Code video](https://www.youtube.com/watch?v=gGDqbPbsjEo), and `assets/robotics-video.jpg` at 2:18 from [the Team 50 Robotics video](https://youtu.be/hErichjOlI8). The profile portrait remains an AI-assisted edit derived from a photograph supplied by Mahmud.
 
 ## Discovery trail
 
 On the About page, six stops reveal those same study facts. Each stop is a button. Tab moves between them, and Enter or Space opens a stop. The status line counts opened stops and says when the trail is complete. Reset closes every stop.
 
 Opened stops are stored in this browser under the key `mm-portfolio-fact-trail`, when local storage is available. If storage is blocked, the trail still works until the page is left or reset. The Background section keeps the core study and profile facts available without the trail.
-
-## Still pending
-
-- Project 1 video link
-- Original photos or screenshots for all three projects; neither supplied Word report contained embedded photos
 
 ## Save this chat
 
